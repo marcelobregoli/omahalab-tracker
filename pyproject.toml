@@ -1,0 +1,12 @@
+[project]
+name = "omahalab-tracker"
+version = "0.1.0"
+description = "Local-first PLO5 hand-history tracker"
+requires-python = ">=3.11"
+
+[project.scripts]
+om-tracker = "om_tracker.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
